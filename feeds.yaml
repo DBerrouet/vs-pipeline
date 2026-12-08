@@ -20,7 +20,7 @@ feeds:
     url: https://agfundernews.com/feed
     enabled: true
 
-    - name: EU-Startups
+  - name: EU-Startups
     url: https://www.eu-startups.com/feed/
     enabled: false   # 403: blocks automated requests
 
